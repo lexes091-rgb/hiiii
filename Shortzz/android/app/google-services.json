@@ -1,0 +1,56 @@
+{
+  "project_info": {
+    "project_number": "963892297701",
+    "firebase_url": "https://ananta-2c38b-default-rtdb.firebaseio.com",
+    "project_id": "ananta-2c38b",
+    "storage_bucket": "ananta-2c38b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:963892297701:android:8fc6d8dbe972fd67fb790c",
+        "android_client_info": {
+          "package_name": "com.flyingdarkdev.ananta"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "963892297701-0v6rlnln9d1qc73v9mb4s4albe756h28.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.flyingdarkdev.ananta",
+            "certificate_hash": "6041ee1ab8a99a3686044e9a21425fb5ece28438"
+          }
+        },
+        {
+          "client_id": "963892297701-6mvmpju2rf697m6os42bgthdp2s4n7gu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDS1LrUJ-f-28c4kYYbZXNupdAqnAUgo90"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "963892297701-6mvmpju2rf697m6os42bgthdp2s4n7gu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "963892297701-t3ok582llb78nh9b9smfh5uj6rot338q.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.flyingdarkdev.ananta.iso",
+                "app_store_id": "123456789"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
